@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agente de IA que agenda exame pelo WhatsApp · Bruno Porreca</title>
+<meta name="description" content="Do exame pendente ao ASO registrado. A equipe só entra quando o caso foge do padrão.">
+<link rel="canonical" href="https://brunojkdesign.github.io/projetos/agendamento-de-exames.html">
+<meta property="og:site_name" content="Bruno Porreca">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://brunojkdesign.github.io/projetos/agendamento-de-exames.html">
+<meta property="og:title" content="Agente de IA que agenda exame pelo WhatsApp · Bruno Porreca">
+<meta property="og:description" content="Do exame pendente ao ASO registrado. A equipe só entra quando o caso foge do padrão.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://brunojkdesign.github.io/img/agendamento-de-exames/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23e0491f'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=3">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><i></i>Bruno Porreca</a>
+  <nav class="nav" aria-label="Principal">
+    <a href="../index.html#projetos">Projetos</a>
+    <a href="../index.html#como-trabalho">Como trabalho</a>
+    <a href="../index.html#contato">Contato</a>
+    <a class="btn-sm" href="../docs/Bruno-Porreca-Curriculo.pdf" download>Currículo</a>
+  </nav>
+</div></header>
+
+<main id="conteudo"><div class="wrap">
+  <p class="crumb"><a href="../index.html#projetos">← Todos os projetos</a></p>
+  <section class="phero">
+    <div class="tags" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px"><span class="tag ia">Sistemas com IA</span></div>
+    <h1>Agente de IA que agenda exame pelo WhatsApp</h1>
+    <p class="lead">Do exame pendente ao ASO registrado. A equipe só entra quando o caso foge do padrão.</p>
+    <div class="meta">
+      <div><span>Onde</span><b>Livon</b></div>
+      <div><span>Quando</span><b>2026</b></div>
+      <div><span>Meu papel</span><b>Especificação, arquitetura e construção com IA</b></div>
+      <div><span>Status</span><b>Em uso desde jul/2026</b></div>
+    </div>
+  </section>
+  
+  <div class="pbody">
+    <div>
+      <section><h2>O problema</h2><p>Marcar exame ocupacional dependia da equipe ligando clínica por clínica, conferindo documento e avisando o colaborador na mão.</p></section>
+      <section><h2>O que eu fiz</h2><ul><li>O sistema pega pela API da Livon quem está com exame pendente.</li><li>Separa as 20 clínicas mais próximas de cada pessoa, num raio ajustável.</li><li>Um agente de IA negocia o horário com cada clínica pelo WhatsApp, respeitando limite de contatos e intervalo entre mensagens.</li><li>Recebe e confere o ASO, registra na plataforma e avisa o colaborador.</li><li>Cada conversa fica com rastro completo para auditoria.</li></ul></section>
+      <section><h2>Resultado</h2><ul><li>Em uso desde jul/2026.</li><li>Mais de 3.500 testes automatizados.</li><li>A equipe parou de ligar clínica por clínica e só entra nos casos fora do padrão.</li></ul></section>
+    </div>
+    <aside class="side"><div class="box"><h3>Em números</h3><div class="nums"><div class="num"><b>3.500+</b><span>testes automatizados</span></div><div class="num"><b>20</b><span>clínicas mais próximas por pessoa</span></div></div></div><div class="box"><h3>Stack e ferramentas</h3><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">LangGraph</span><span class="chip">WhatsApp (Evolution API)</span><span class="chip">Chatwoot</span><span class="chip">Supabase</span><span class="chip">Redis</span><span class="chip">Langfuse</span><span class="chip">Prometheus e Grafana</span></div></div><div class="box"><h3>Links</h3><div class="links"><a class="btn" href="../docs/Case-BPO-de-exames.pdf" download>Baixar o case em PDF</a></div></div></aside>
+  </div>
+  <section class="gal"><h2>Imagens</h2><p class="hint">Clique numa imagem para ampliar.</p><div class="shots"><figure class="shot"><div class="plain"><img src="../img/agendamento-de-exames/01.webp" width="1600" height="900" alt="O fluxo completo, do pedido ao ASO." loading="lazy"></div><figcaption>O fluxo completo, do pedido ao ASO.</figcaption></figure><figure class="shot"><div class="plain"><img src="../img/agendamento-de-exames/02.webp" width="1287" height="911" alt="Página 1 do case em PDF." loading="lazy"></div><figcaption>Página 1 do case em PDF.</figcaption></figure><figure class="shot"><div class="plain"><img src="../img/agendamento-de-exames/03.webp" width="1287" height="911" alt="Página 2 do case em PDF." loading="lazy"></div><figcaption>Página 2 do case em PDF.</figcaption></figure></div></section>
+  <nav class="pnav" aria-label="Outros projetos">
+    <a href="clinicas-parceiras.html"><span>← Anterior</span><b>Prospecção de clínicas com dados públicos e IA</b></a>
+    <a class="nx" href="grupo-ems.html"><span>Próximo →</span><b>Dispensação de medicamentos e SESMT para o Grupo EMS</b></a>
+  </nav>
+</div></main>
+<footer><div class="wrap"><span>Bruno Porreca · Growth, automação e IA · Campinas/SP</span><span>Código dos projetos em repositórios privados</span></div></footer>
+<script src="../assets/site.js?v=3"></script>
+</body>
+</html>
